@@ -1,0 +1,3 @@
+- 퍼블리셔가 따로 없고 백엔드 개발자 둘이 사이드 프로젝트로 하기 때문에 UI framework 필템
+- 이거저거 보다가 BootstrapVue 랑 PrimeVue 둘 중에 고민 했는데 PrimeVue로 선택했다. 지원하는 컴포넌트나 디자인 맘에 들어서 정하게 됐는데 너무 무거워보여서 잘못 선택했나 싶기..도... 그래도 일단 써보기로
+- https://www.primefaces.org/primevue/showcase/#/setup
